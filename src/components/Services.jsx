@@ -1,7 +1,7 @@
 import React from "react";
 import assets from "../assets/assets";
 import Title from "./Title";
-import ServicesCard from "./Servicescard";
+import ServicesCard from "./ServicesCard";
 import { motion } from "motion/react";
 
 const Services = () => {
